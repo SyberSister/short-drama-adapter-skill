@@ -1,0 +1,31 @@
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local/private source materials
+*.doc
+*.docx
+*.pdf
+*.txt
+*.rar
+*.zip
+*.7z
+extracted_text/
+raw_sources/
+private_sources/
+novels/
+books/
+
+# Generated local outputs
+outputs/
+dist/
+build/

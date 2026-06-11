@@ -1,0 +1,7 @@
+interface:
+  display_name: "短剧三模式编剧"
+  short_description: "小说改编、商业植入、原创短剧生成"
+  default_prompt: "Use $short-drama-adapter to create or evaluate a Chinese short drama in adaptation, commercial placement, or original generation mode."
+
+policy:
+  allow_implicit_invocation: true
